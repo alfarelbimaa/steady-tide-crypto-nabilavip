@@ -1,0 +1,10 @@
+{
+  "asset_class": "crypto",
+  "weights": {
+    "BTC-USD": 0.045,
+    "ETH-USD": 0.027,
+    "SOL-USD": 0.018
+  },
+  "deadline": "2026-12-22T21:15:00Z",
+  "tranche_gap_sec": 1500
+}
